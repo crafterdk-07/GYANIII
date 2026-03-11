@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Page - Gyani</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <style>
+        /* Map Container Styling */
+        #worldMap, #indiaMap {
+            height: 400px; 
+            width: 100%;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 2px solid #0d2b56;
+        }
+        .data-section { padding: 20px; }
+        select, input { padding: 10px; margin: 10px 0; width: 100%; max-width: 300px;}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><h2>GYANI</h2></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="knowledge.html">Knowledge</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <button id="langToggle" class="btn primary">हिंदी / English</button>
+    </nav>
+
+    <section class="data-section">
+        <h2>Interactive Maps</h2>
+        <h3>World Map</h3>
+        <div id="worldMap"></div>
+
+        <h3>India Map</h3>
+        <div id="indiaMap"></div>
+    </section>
+
+    <section class="data-section">
+        <h2>General Knowledge Hub</h2>
+        
+        <h3>Prime Ministers & Presidents</h3>
+        <select id="countrySelect">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+        <div id="leadersResult"></div>
+
+        <hr>
+        <h3>Indian States & Districts</h3>
+        <select id="stateSelect">
+            <option value="">Select a State</option>
+            </select>
+        <div id="districtsResult"></div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+    <script src="data.js"></script>
+    <script src="knowledge-script.js"></script>
+    <script src="guard.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+<script>
+   const firebaseConfig = { /* Aapki details */ };
+   firebase.initializeApp(firebaseConfig);
+</script>
+
+
+</body>
+</html>

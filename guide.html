@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Guide & Roadmap - Gyani</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .guide-container { max-width: 900px; margin: 40px auto; padding: 20px; }
+        .section-card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 30px; border-left: 5px solid #0d2b56; }
+        .roadmap-list li { margin-bottom: 10px; font-size: 16px; line-height: 1.6; }
+        .vacancy-item { background: #f9f9f9; padding: 15px; margin-bottom: 10px; border-left: 4px solid #f1c40f; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><h2>GYANI</h2></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="knowledge.html">Knowledge</a></li>
+            <li><a href="motivation.html">Motivation</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="guide-container">
+        <div class="section-card">
+            <h2 style="color: #0d2b56; margin-bottom: 15px;">Target: Exam Roadmap</h2>
+            <ul class="roadmap-list">
+                <li><strong>Step 1:</strong> Syllabus aur Exam Pattern ko dhyan se samjhein.</li>
+                <li><strong>Step 2:</strong> Previous Year Questions (PYQs) solve karein.</li>
+                <li><strong>Step 3:</strong> Basic concepts clear karne ke liye NCERTs ya standard books padhein.</li>
+                <li><strong>Step 4:</strong> Gyani platform ke Knowledge page se Maps aur Facts revise karein.</li>
+                <li><strong>Step 5:</strong> Daily mock tests dein aur apni galtiyan sudharein.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2 style="color: #0d2b56; margin-bottom: 15px;">Latest Job Vacancies (Update: March 2026)</h2>
+            <div class="vacancy-item">
+                <h3>SSC CGL 2026 Notification Out</h3>
+                <p>Last Date to Apply: 15th April 2026 | Eligibility: Graduation</p>
+            </div>
+            <div class="vacancy-item">
+                <h3>Railway RRB NTPC</h3>
+                <p>Expected Vacancies: 35,000+ | Official notice coming soon.</p>
+            </div>
+            <div class="vacancy-item">
+                <h3>State Police Constable</h3>
+                <p>Physical test dates announced. Check official website for admit cards.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    <script>
+        const firebaseConfig = { /* Aapki Firebase Config Details Yahan Aayengi */ };
+        if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }
+    </script>
+    <script src="guard.js"></script>
+</body>
+</html>

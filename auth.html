@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Sign Up - Gyani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><h2>GYANI</h2></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    <div class="auth-container" style="max-width: 400px; margin: 50px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+        <h2 id="formTitle" style="text-align: center; color: #0d2b56;">Login to Gyani</h2>
+        
+        <div style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+            <input type="email" id="email" placeholder="Enter your Email" class="input-field">
+            <input type="password" id="password" placeholder="Enter your Password" class="input-field">
+            
+            <button id="actionBtn" class="btn primary" onclick="handleAuth()">Login</button>
+            <button onclick="forgotPassword()" style="background: none; border: none; color: blue; cursor: pointer; text-align: right;">Forgot Password?</button>
+        </div>
+
+        <p style="text-align: center; margin-top: 20px;">
+            <span id="toggleText">Don't have an account?</span> 
+            <button onclick="toggleMode()" style="background: none; border: none; color: #0d2b56; font-weight: bold; cursor: pointer;">Click Here</button>
+        </p>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    
+    <script src="auth.js"></script>
+</body>
+</html>

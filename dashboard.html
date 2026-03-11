@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Gyani</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-container { max-width: 800px; margin: 50px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .info-card { background: #f4f4f9; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 5px solid #0d2b56; }
+        .status-pending { color: orange; font-weight: bold; }
+        .status-approved { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><h2>GYANI</h2></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="knowledge.html">Knowledge</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="#" onclick="logoutUser()" style="color: #ff4757;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-container">
+        <h2 style="color: #0d2b56; margin-bottom: 20px;">Welcome to Your Dashboard</h2>
+        
+        <div class="info-card">
+            <h3>Profile Details</h3>
+            <p><strong>Email:</strong> <span id="userEmail">Loading...</span></p>
+            <p><strong>Current Plan:</strong> <span id="currentPlan" style="color: #f1c40f; font-weight: bold; font-size: 18px;">Loading...</span></p>
+            <p><strong>Account Created:</strong> <span id="joinDate">Loading...</span></p>
+            <p id="expiryDateContainer" style="display:none;"><strong>Plan Expiry Date:</strong> <span id="expiryDate"></span></p>
+        </div>
+
+        <div class="info-card">
+            <h3>Recent Payment Requests</h3>
+            <div id="paymentStatusArea">
+                <p>No recent payment requests found.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    
+    <script src="dashboard.js"></script>
+</body>
+</html>

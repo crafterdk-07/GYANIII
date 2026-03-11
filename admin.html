@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Gyani</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container { padding: 30px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #0d2b56; color: white; }
+        .approve-btn { background-color: #27ae60; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+    <div id="adminLoginSection" class="auth-container" style="display: none;">
+        <h2>Admin Login</h2>
+        <input type="email" id="adminEmail" placeholder="Admin Email" class="input-field">
+        <input type="password" id="adminPassword" placeholder="Admin Password" class="input-field">
+        <button class="btn primary" onclick="adminLogin()">Access Admin Panel</button>
+    </div>
+
+    <div id="adminDashboard" class="admin-container" style="display: none;">
+        <h1 style="color: #0d2b56;">Gyani Admin Dashboard</h1>
+        <button class="btn" style="background: red; color: white; float: right;" onclick="logoutAdmin()">Exit Admin</button>
+        <hr style="margin: 20px 0;">
+
+        <h3>Pending Payment Approvals</h3>
+        <table id="requestsTable">
+            <tr>
+                <th>User Email</th>
+                <th>Plan Requested</th>
+                <th>Payment ID (Razorpay)</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+            </table>
+
+        <h3 style="margin-top: 50px;">All Registered Users</h3>
+        <table id="usersTable">
+            <tr>
+                <th>User Email</th>
+                <th>Current Plan</th>
+                <th>Join Date</th>
+                <th>Expiry Date</th>
+            </tr>
+            </table>
+
+            <h3 style="margin-top: 50px; color: #0d2b56;">Update Motivation Page</h3>
+    <div style="background: #f4f4f9; padding: 20px; border-radius: 8px;">
+        <label>YouTube Embed Link:</label><br>
+        <input type="text" id="adminVideoLink" placeholder="https://www.youtube.com/embed/..." style="width: 100%; padding: 10px; margin: 10px 0;"><br>
+        
+        <label>Daily Quote:</label><br>
+        <textarea id="adminQuote" placeholder="Enter new quote here..." style="width: 100%; padding: 10px; margin: 10px 0; height: 80px;"></textarea><br>
+        
+        <button class="btn primary" onclick="updateMotivationData()">Save Content</button>
+    </div>
+    </div>
+
+    <hr style="margin: 40px 0;">
+    <h3 style="color: #0d2b56;">Update Knowledge Page (Leaders)</h3>
+    <div style="background: #f4f4f9; padding: 20px; border-radius: 8px;">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
+            <input type="text" id="leaderCountry" placeholder="Country (e.g., India)" class="input-field" style="flex: 1;">
+            <input type="text" id="leaderRole" placeholder="Role (PM / President)" class="input-field" style="flex: 1;">
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
+            <input type="text" id="leaderName" placeholder="Name (e.g., Narendra Modi)" class="input-field" style="flex: 1;">
+            <input type="text" id="leaderYear" placeholder="Year (e.g., 2014 - Present)" class="input-field" style="flex: 1;">
+        </div>
+        
+        <button class="btn primary" onclick="addLeader()">Add / Update Leader</button>
+    </div>
+
+    <h4 style="margin-top: 20px; color: #0d2b56;">Added Leaders List</h4>
+    <table id="adminLeadersTable" style="margin-bottom: 50px;">
+        <tr>
+            <th>Country</th>
+            <th>Role</th>
+            <th>Name</th>
+            <th>Tenure (Year)</th>
+            <th>Action</th>
+        </tr>
+        </table>
+
+        <hr style="margin: 40px 0;">
+    <h3 style="color: #0d2b56;">Update States & Districts</h3>
+    <div style="background: #f4f4f9; padding: 20px; border-radius: 8px;">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
+            <input type="text" id="stateName" placeholder="State Name (e.g., Rajasthan)" class="input-field" style="flex: 1;">
+            <input type="text" id="stateCapital" placeholder="Capital (e.g., Jaipur)" class="input-field" style="flex: 1;">
+        </div>
+        <div style="margin-bottom: 10px;">
+            <textarea id="stateDistricts" placeholder="Sabhi districts comma lagakar likhein (Jaise: Bikaner, Jaipur, Ajmer...)" class="input-field" style="width: 100%; height: 80px;"></textarea>
+        </div>
+        
+        <button class="btn primary" onclick="addState()">Add / Update State</button>
+    </div>
+
+    <h4 style="margin-top: 20px; color: #0d2b56;">Added States List</h4>
+    <table id="adminStatesTable" style="margin-bottom: 50px;">
+        <tr>
+            <th>State</th>
+            <th>Capital</th>
+            <th>Total Districts</th>
+            <th>Action</th>
+        </tr>
+        </table>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    
+    <script src="admin.js"></script>
+</body>
+</html>

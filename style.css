@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-family: center;
+    background-color: #0d2b56; /* Logo ke matching color */
+    color: white;
+    padding: 15px 30px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {
+    color: #f1c40f;
+}
+
+.btn {
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn.primary {
+    background-color: #f1c40f;
+    color: #0d2b56;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Footer & Admin Link */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e0e0e0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.admin-link {
+    color: #ccc; /* Bahut light color takki sabko na dikhe */
+    text-decoration: none;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   Authentication (Login/Signup) Page CSS
+   ========================================= */
+
+.auth-container {
+    max-width: 400px;
+    margin: 80px auto; /* Screen ke center me lane ke liye */
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Halka sa 3D shadow effect */
+    border-top: 5px solid #f1c40f; /* Gyani brand ka yellow/gold color */
+}
+
+.auth-container h2 {
+    text-align: center;
+    color: #0d2b56; /* Dark blue color */
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.input-field:focus {
+    border-color: #0d2b56; /* Jab user type karega toh border blue ho jayegi */
+    outline: none;
+}
+
+.auth-container .btn {
+    width: 100%; /* Button ko full width karne ke liye */
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Forgot Password & Toggle Button Styling */
+.auth-container p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* =========================================
+   Pricing Page CSS
+   ========================================= */
+.pricing-section {
+    padding: 60px 20px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Mobile par cards ek ke niche ek aayenge */
+}
+
+.price-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+    position: relative;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-10px); /* Hover karne par card thoda upar aayega */
+}
+
+.price-card h3 { color: #0d2b56; font-size: 22px; margin-bottom: 15px;}
+.price-card h2 { color: #f1c40f; font-size: 36px; margin-bottom: 5px;}
+.price-card p { color: #777; font-size: 14px; margin-bottom: 20px;}
+
+.price-card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.price-card ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+
+.price-card.premium {
+    border: 2px solid #f1c40f; /* Premium plan highlight karne ke liye */
+    transform: scale(1.05); /* Thoda bada dikhega */
+}
+
+.price-card.premium:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f1c40f;
+    color: #0d2b56;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+}

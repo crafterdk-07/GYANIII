@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyani - Study Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <h2>GYANI</h2>
+            <p style="font-size: 10px; color: #f1c40f;">Knowledge That Matters</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="knowledge.html">Knowledge</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="motivation.html">Motivation</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="dashboard.html" id="dashboard-btn" style="display:none;">Dashboard</a></li>
+             
+        </ul>
+        <div class="auth-buttons" id="authButtons">
+            <button id="loginBtn" class="btn" onclick="window.location.href='auth.html'">Login</button>
+            <button id="signupBtn" class="btn primary" onclick="window.location.href='auth.html'">Sign Up</button>
+            
+            <button id="logoutBtn" class="btn" style="display:none; background-color: #ff4757; color: white;" onclick="logoutGlobalUser()">Sign Out</button>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div id="liveDateTime" style="text-align: center; background: #f1c40f; color: #0d2b56; padding: 10px; font-weight: bold; font-size: 16px;">
+    Loading time...
+</div>
+        <h1>Welcome to Gyani Study Center</h1>
+        <p>Aapki Kamyabi Ki Taraf Pehla Kadam.</p>
+        <br>
+        <a href="pricing.html" class="btn primary">View Plans</a>
+
+        
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gyani Study Center. All rights reserved.</p>
+        <p>Contact: gwdpirates@gmail.com</p>
+        <a href="admin.html" class="admin-link">Admin Panel</a>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
